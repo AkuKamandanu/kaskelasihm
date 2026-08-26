@@ -937,7 +937,7 @@ function renderIncomePage(){
           </div>
           <div class="field money">
             <label>Nominal (Rp)</label>
-            <input type="number" name="amount" min="0" step="500" placeholder="cth. 10000" required>
+            <input type="number" name="amount" min="0" step="1" placeholder="cth. 10000" required>
           </div>
           <div class="field">
             <label>Nama Siswa</label>
@@ -1010,7 +1010,7 @@ function openEditIncomeModal(id){
           </div>
           <div class="field" style="margin-bottom:12px;">
             <label>Nominal (Rp)</label>
-            <input type="number" name="amount" min="0" step="500" value="${rec.amount}" required>
+            <input type="number" name="amount" min="0" step="1" value="${rec.amount}" required>
           </div>
           <div class="field" style="margin-bottom:16px;">
             <label>Nama Siswa</label>
@@ -1076,7 +1076,7 @@ function renderExpensePage(){
           </div>
           <div class="field money">
             <label>Nominal (Rp)</label>
-            <input type="number" name="amount" min="0" step="500" placeholder="cth. 25000" required>
+            <input type="number" name="amount" min="0" step="1" placeholder="cth. 25000" required>
           </div>
           <div class="field" id="exp-student-field" style="display:none;">
             <label>Nama Siswa <span style="font-weight:400; color:var(--muted);">(penarikan tabungan)</span></label>
@@ -1167,7 +1167,7 @@ function openEditExpenseModal(id){
           </div>
           <div class="field" style="margin-bottom:12px;">
             <label>Nominal (Rp)</label>
-            <input type="number" name="amount" min="0" step="500" value="${rec.amount}" required>
+            <input type="number" name="amount" min="0" step="1" value="${rec.amount}" required>
           </div>
           <div class="field" id="edit-exp-student-field" style="margin-bottom:12px; display:none;">
             <label>Nama Siswa <span style="font-weight:400; color:var(--muted);">(penarikan tabungan)</span></label>
