@@ -1,0 +1,7 @@
+# GitHub Pages configuration
+# Disables Jekyll processing so index.html served as-is
+plugins: []
+include:
+  - index.html
+exclude:
+  - README.md
